@@ -11,7 +11,7 @@ The major code files included in the Dashboard package are:\
 a) **Dashboard.java** : the dashboard page, the page used to navigate through courses, upload notes, search courses\
 b) **ThirdYearCourses.java** : the third year courses/3000-level EECS courses page, which currently includes only one course **EECS 3311**\
 c) **CourseResource.java** : the Courses Resource page which includes study materials on different topics for a given course.\
-d) **addFile.java** : the upload page where users can upload notes and study materials for courses.\
+d) **addFile.java** : the upload page where users can upload notes and study materials for courses.
 
 2) **domainobjects**\
 The components package consists of domain-specific objects code files of the project:\
@@ -19,7 +19,7 @@ a) **Course.java**\
 b) **CourseList.java**\
 c) **DOB.java**\
 d) **User.java**\
-c) **userList.java**\
+c) **userList.java**
 
 **Main.java** : the class which contains the **main()** method used to execute the program. 
 
