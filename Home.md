@@ -42,3 +42,4 @@ Our group had its first meeting on <b>Thursday February 2, 2023</b> where we dis
 
 <p>For the course list, we wanted the empty space to display the course year level and the courses under it upon clicking on the course list drop down menu. We also decided to have individual buttons for each courses which redirects the user to the designated page for that specific course.</p>
 
+<p>For the ease of navigating the materials, the user will find the uploaded materials organized by topics.</p>
