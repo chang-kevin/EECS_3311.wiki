@@ -14,7 +14,7 @@ By providing students with the right tools and resources, we aim to enhance stud
 
 
 <h1>Design of the UI</h1>
-In our first meeting on Thursday February 2nd, we discussed:
+Our group had its first meeting on <b>Thursday February 2, 2023</b> where we discussed:
 <ul>
 <li>the general framework of the application</li>
 <li>the functionalities that we would be able to add in the current time frame</li>
@@ -26,8 +26,14 @@ In our first meeting on Thursday February 2nd, we discussed:
 <img src="https://user-images.githubusercontent.com/77212956/217989024-8533b201-bad2-4331-81d5-8067e2647e3b.png" height="500"><img/>
 <br>
 <br>
+<p>In the initial meeting we also discussed the framework of the dashboard page that would appear after the user would log in. The framework of the dashboard remained the same throughout the development process. We also decided that the profile and course list button would be a drop down menu when the user hovers over it with their mouse. We decided that the profile drop down menu would consist of user settings and logout.</p>
+<img width="389" alt="Screenshot 2023-02-09 at 10 28 28 PM" src="https://user-images.githubusercontent.com/77212956/217993364-93495398-d216-4581-ba5c-f5f301bff974.png">
+
 <p>As we were writing the code we realized that by creating a landing page like the one shown in the image above, the user would have to click multiple times which might reduce the overall user experience of the application. After looking at various different login forms we decided to use Google as a reference. We saw that when a user wants to login into their Google account they would get a signup form looking like this.</p>
 <img width="423" alt="Screenshot 2023-02-09 at 10 10 20 PM" src="https://user-images.githubusercontent.com/77212956/217990990-49c8ea29-eb8e-4b39-b6d9-fa748888a103.png">
 <br>
 <br>
-<p>We believed that this type of layout would provide a much better experience for the user so we decided to implement it. </p>
+<p>We believed that this type of layout would provide a much better experience for the user so we decided to implement it. Our next sketch of the landing page looked like this</p>
+<img width="383" alt="Screenshot 2023-02-09 at 10 24 42 PM" src="https://user-images.githubusercontent.com/77212956/217992863-767c4528-a5ee-44f0-8cc2-e1a84491252c.png">
+<br>
+<br>
