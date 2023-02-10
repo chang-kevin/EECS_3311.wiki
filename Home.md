@@ -10,11 +10,8 @@ In the pre-release version of the system, users will be able to sign up, login a
 
 By providing students with the right tools and resources, we aim to enhance student learning and aid in their academic success. With StudyLink, we aim to provide the playing field for all students and give them the support they need to excel in their courses and reach their full potential. The goal of this platform is to be the one-stop shop resource for EECS students’ study materials needs, and we will continue to innovate and improve the platform by extending it to other majors in the future, as well as taking user feedback for potential features.
 
-<h1>UML Class Diagram</h1>
-
-
 <h1>Design of the UI</h1>
-Our group had its first meeting on <b>Thursday February 2, 2023</b> where we discussed:
+Our group had its first meeting on <b>Thursday February 3, 2023</b> where we discussed:
 <ul>
 <li>the general framework of the application</li>
 <li>the functionalities that we would be able to add in the current time frame</li>
