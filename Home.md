@@ -36,15 +36,22 @@ Our group had its first meeting on <b>Thursday February 3, 2023</b> where we dis
 <br>
 
 <p>We wanted a page where all features are available to the user. We decided to create a home page containing a taskbar containing the upload function where the user can add to share their study materials, a course list feature where they can find the EECS courses categorized by year level, a search function to easily navigate to their course of interest and a profile menu for account, settings, and logging out purposes.</p> 
-<img width="383" alt="dashboard" src="https://user-images.githubusercontent.com/77253494/218010562-c24ec61b-16b5-40e6-9e6e-abe9edc0708d.jpg">
+<img width="340" alt="dashboard" src="https://user-images.githubusercontent.com/77253494/218010562-c24ec61b-16b5-40e6-9e6e-abe9edc0708d.jpg">
 <br>
 <br>
 
 <p>A pop-up window will appear after click the upload button. The user can upload their file under a specific course and indicate the course instructor for that course.</p>
-<img width="383" alt="upload window" src="https://user-images.githubusercontent.com/77253494/218010939-2a0959cf-f76f-447d-a33a-5f6a59e3d9b2.jpg">
+<img width="340" alt="upload window" src="https://user-images.githubusercontent.com/77253494/218010939-2a0959cf-f76f-447d-a33a-5f6a59e3d9b2.jpg">
 <br>
 <br>
 
 <p>For the course list, we wanted the empty space to display the course year level and the courses under it upon clicking on the course list drop down menu. We also decided to have individual buttons for each courses which redirects the user to the designated page for that specific course.</p>
+<img width="340" alt="coursepage" src="https://user-images.githubusercontent.com/77253494/218016147-5eabd133-83db-4e45-962c-2e79d4ef39c1.jpg">
+<br>
+<br>
 
 <p>For ease of navigating the materials, the user will find the uploaded materials organized by topics.</p>
+<img width="340" alt="eecs 3311" src="https://user-images.githubusercontent.com/77253494/218016182-0c396872-cc4a-4174-8576-8802418433fc.jpg">
+<br>
+<br>
+
