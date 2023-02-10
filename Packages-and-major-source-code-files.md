@@ -16,10 +16,11 @@ d) **CourseResource.java** : the Courses Resource page which includes study mate
 
 2) **domainobjects**\
 The components package consists of domain-specific objects code files of the project:\
+These are the objects that communicate with other layers for example course is being stored in course list which in turn is being called by components that way domain objects helps in acting as interface between layers.
 a) **Course.java**\
 b) **CourseList.java**\
 c) **DOB.java**\
 d) **User.java**\
 e) **UsersList.java**
 
-**Main.java** : the class which contains the **main()** method used to execute the program. 
+**Main.java** : the class which contains the **main()** method used to execute the program.It acts as application layer to initialize the system. 
