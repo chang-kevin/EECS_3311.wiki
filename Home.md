@@ -37,3 +37,5 @@ Our group had its first meeting on <b>Thursday February 2, 2023</b> where we dis
 <img width="383" alt="Screenshot 2023-02-09 at 10 24 42 PM" src="https://user-images.githubusercontent.com/77212956/217992863-767c4528-a5ee-44f0-8cc2-e1a84491252c.png">
 <br>
 <br>
+
+<p>We wanted a page where all features are available to the user. We decided to create a home page containing a taskbar containing the upload function where the user can add to share their study materials, a course list feature where they can find the EECS courses categorized by year level, a search function to easily navigate to their course of interest and a profile menu for account, settings, and logging out purposes.</p> 
