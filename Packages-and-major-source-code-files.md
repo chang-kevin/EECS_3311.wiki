@@ -20,6 +20,6 @@ a) **Course.java**\
 b) **CourseList.java**\
 c) **DOB.java**\
 d) **User.java**\
-e) **UsersList.java**\
+e) **UsersList.java**
 
 **Main.java** : the class which contains the **main()** method used to execute the program. 
