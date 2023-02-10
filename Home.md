@@ -44,9 +44,10 @@ Our group had its first meeting on <b>Thursday February 2, 2023</b> where we dis
 <br>
 
 <p>A pop-up window will appear after click the upload button. The user can upload their file under a specific course and indicate the course instructor for that course.</p>
-
+<img width="383" alt="upload window" src="https://user-images.githubusercontent.com/77253494/218010939-2a0959cf-f76f-447d-a33a-5f6a59e3d9b2.jpg">
+<br>
+<br>
 
 <p>For the course list, we wanted the empty space to display the course year level and the courses under it upon clicking on the course list drop down menu. We also decided to have individual buttons for each courses which redirects the user to the designated page for that specific course.</p>
-![uploadwindow](https://user-images.githubusercontent.com/77253494/218010939-2a0959cf-f76f-447d-a33a-5f6a59e3d9b2.jpg)
 
 <p>For ease of navigating the materials, the user will find the uploaded materials organized by topics.</p>
