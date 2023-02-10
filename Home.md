@@ -39,3 +39,6 @@ Our group had its first meeting on <b>Thursday February 2, 2023</b> where we dis
 <br>
 
 <p>We wanted a page where all features are available to the user. We decided to create a home page containing a taskbar containing the upload function where the user can add to share their study materials, a course list feature where they can find the EECS courses categorized by year level, a search function to easily navigate to their course of interest and a profile menu for account, settings, and logging out purposes.</p> 
+
+<p>For the course list, we wanted the empty space to display the course year level and the courses under it upon click on the course list drop down menu. We also decided to have individual buttons for each courses which redirects the user to the designated page for that specific course.</p>
+
