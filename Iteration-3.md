@@ -22,4 +22,10 @@ This iteration came with many changes
 ### Integration Testing
 <p>In this iteration we did integration testing on several classes including: login, AccountManagement, ForgotPassword, and Signup page. 
 
-In the AccountManagement class we did integration testing with the database and the user class. In the AccountManagement class, the user has the option to 
+In the login test class we did integration testing with the database and login class. We tested the login test class against invalid login attempts, empty fields, and with a valid login.
+
+In the AccountManagement test class we did integration testing with the database, account management class, and the user class. In the AccountManagement class, the user has the option to change their username. So we did an integration test to make sure that changing the username would work. 
+
+In the forgot password test class we did integration test with the database, forgot password class, and the user class. We had setup security questions so that in case the user does forget their password they can retrieve it with the security questions. We tested this class with invalid username and with the changed password. 
+
+In the sign up page class we did integration testing with the database, sign up and the user class. We testing the sign up class against empty fields, against duplicate entries in the database, and with a successful sign up attempt.
