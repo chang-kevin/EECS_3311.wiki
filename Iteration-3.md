@@ -1,4 +1,4 @@
-## This iteration came with many changes
+This iteration came with many changes
 * Implemented Upload feature
 * Significantly improved the UI
 
